@@ -1,0 +1,16 @@
+{
+  "name": "eco-monitor-dashboard",
+  "version": "1.0.0",
+  "description": "Smart City Environmental Monitoring Dashboard",
+  "type": "module",
+  "scripts": {
+    "dev": "npm run server & npm run client",
+    "server": "node server/index.js",
+    "client": "cd client && npm run dev",
+    "build": "cd client && npm run build",
+    "preview": "cd client && npm run preview"
+  },
+  "keywords": ["environmental", "monitoring", "smart-city", "dashboard"],
+  "author": "",
+  "license": "MIT"
+}
